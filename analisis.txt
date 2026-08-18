@@ -1,7 +1,7 @@
 Interpretacion de datos de la imagen image-1.png
-- El modelo obtuvo un Accuracy de 63.36%, por lo que acertó en aproximadamente el 63% de los casos. 
-  El Recall de 64.18% indica que logró detectar cerca del 64% de los clientes que realmente eran "yes".
-  La Precision fue de solo 18.79%, por lo que muchas de las predicciones positivas fueron incorrectas. 
+- El modelo obtuvo un Accuracy de 63.36%, por lo que acertó el 63% de los casos. 
+  El Recall indica que logró detectar que el 64% de los clientes que realmente eran "yes".
+  La Precision fue de 18%, por lo que muchas de las predicciones positivas fueron incorrectas. 
   El F1-score de 29.07% dice que puede mejorar todavia.
 
 

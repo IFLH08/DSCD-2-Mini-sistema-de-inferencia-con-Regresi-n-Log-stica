@@ -67,4 +67,3 @@ python -m uvicorn app.main:app --reload
 
 #Ejecutar Frontend
 python -m streamlit run frontend/app.py
-
